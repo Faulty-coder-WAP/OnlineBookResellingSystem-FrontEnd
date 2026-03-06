@@ -3,7 +3,7 @@ import React from 'react'
 const NavLeft = () => {
   return (
     <>
-    <div className="logo">
+    <div className="logo-left">
         OnlineBookResellingSystem
     </div>
     

@@ -7,11 +7,21 @@
 html,
 body {
   color: white;
-  background-color: rgb(0, 0, 0);
+  background-image: url("/public/images/mainpage.jpg");
+  background-size: cover;
+  background-position: center;
   height: 100%;
   width: 100%;
   scroll-behavior: smooth;
   overflow-x: hidden;
+}
+
+.html,body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: black;
+  opacity: 0.69;
 }
 html::-webkit-scrollbar {
   width: 1vw;
