@@ -14,14 +14,16 @@ body {
   width: 100%;
   scroll-behavior: smooth;
   overflow-x: hidden;
+  position: relative;
 }
 
-.html,body::before {
+.html,
+body::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: black;
-  opacity: 0.69;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
 }
 html::-webkit-scrollbar {
   width: 1vw;
@@ -31,4 +33,15 @@ html::-webkit-scrollbar-thumb {
 }
 html::-webkit-scrollbar-track {
   background-color: rgb(24, 24, 24);
+}
+.app {
+  position: relative;
+  z-index: 1;
+}
+
+main{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }

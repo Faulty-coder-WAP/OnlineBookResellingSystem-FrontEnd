@@ -2,7 +2,7 @@
   height: 4vh;
   width: 90vw;
   background-color: rgba(117, 117, 117, 0.404);
-  backdrop-filter: blur(60px);
+  backdrop-filter: blur(10px);
   margin: 10px auto;
   border-radius:15px;
   color: rgb(255, 251, 239);
@@ -25,6 +25,11 @@
   gap: 20px;
   list-style: none;
   cursor: pointer;
+}
+
+.navright .rig{
+  text-decoration: none;
+  color: rgb(255, 251, 239);
 }
 
 .nav-main li:hover{

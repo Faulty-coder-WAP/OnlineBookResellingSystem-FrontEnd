@@ -1,0 +1,43 @@
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2c2c2c18;
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  height: fit-content;
+  width: 55vw; 
+}
+
+.content p {
+  word-spacing: 20px;
+  padding: 20px;
+  line-height: 45px;
+  font-size: 37px;
+  font-family: "Stalemate", cursive;
+  font-weight:400;
+  font-style: italic;
+}
+
+.mainabout {
+  height: 10vh;
+  width: 55vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(59, 59, 59, 0.185);
+  color: rgb(255, 255, 255);
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+}
+
+.mainabout h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 350%;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
