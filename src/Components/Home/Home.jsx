@@ -2,6 +2,7 @@ import React from "react";
 import axios from "axios";
 import BookCard from "./BookCard";
 import { useState, useEffect } from "react";
+import "./Home.css"
 
 const Home = () => {
   const [books, setbooks] = useState([]);
@@ -18,11 +19,10 @@ const Home = () => {
   return (
     <>
       <div className="bookcards">
-       {books.map((book)=>{
-        <BookCard key={book.id} book={book}/>
-       })}
+       {books.map((book)=>(
+        <BookCard key={book.bookId} book={book}/>
+       ))}
       </div>
-      Home
     </>
   );
 };

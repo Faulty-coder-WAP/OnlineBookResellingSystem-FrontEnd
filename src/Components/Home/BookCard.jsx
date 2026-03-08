@@ -1,15 +1,16 @@
-import React from 'react'
+import React from "react";
 
-const BookCard = (book) => {
+const BookCard = ({ book }) => {
   return (
-    <div className='card'>
-      <img src={book.url} />
-      <h3>{book.title}</h3>
-      <h3>{book.postedBy}</h3>
-      <h2>{book.price}</h2>
+    <div className="card">
+      <img className="bookimg" src={book.imageUrl} />
+      <div className="details">
+        <h3>BookName:{book.bookName}</h3>
+        <h3>Sellername:{book.postedBy}</h3>
+        <h3>SellingPrice:{book.price}</h3>
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default BookCard
-
+export default BookCard;
