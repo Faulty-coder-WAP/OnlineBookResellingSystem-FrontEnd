@@ -8,7 +8,7 @@ const Home = () => {
   const [books, setbooks] = useState([]);
   useEffect(() => {
     axios
-      .get("https://onlinebookresellingsystem-fc.onrender.com/books/getbooks")
+      .get("https://onlinebookresellingsystem-fc.onrender.com/books/getbooks?pageNo=1&pageSize=5")
       .then((response) => {
         setbooks(response.data);
       })

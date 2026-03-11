@@ -1,32 +1,56 @@
 .bookcards {
-  height: 80vh;
-  width: 90vw;
   margin-top: 3%;
   padding: 20px;
   padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 100px;
 }
 
 .card {
   border: 2px solid rgba(255, 255, 255, 0.288);
   background-color: rgba(136, 136, 136, 0.26);
-   backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   border-radius: 15px;
   color: rgb(255, 255, 255);
-  height: 40vh;
-  width: 20vw;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
+  gap: 50px;
+  height: 60vh;
 }
 
 .bookimg {
-  object-fit: fill;
   height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5%;
+}
+
+.bookimg .img {
+  width: 150px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  margin: auto;
   border-radius: 8px;
 }
 
-.details{
-    margin-top: 20px;
+.details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  height: 50%;
+  background-color: blue;
+  margin-top: 20px;
+}
+
+.details h3{
+  width: 80%;
+   text-align: left;
+  font-size: medium;
+   margin: 0px;
 }
